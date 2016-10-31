@@ -1,2 +1,2 @@
 Welcome to the t1 wiki!
-[ddd](ict151)
+[module 151](ICT-151)
